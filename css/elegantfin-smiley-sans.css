@@ -1,0 +1,19 @@
+/* ElegantFin 主题（建议本地托管到 jellyfin-web/assets/themes/elegantfin.css，也可改为 jsDelivr CDN） */
+@import url('/web/assets/themes/elegantfin.css');
+
+/* 得意黑 (Smiley Sans) 默认网页软字幕字体 */
+@font-face {
+  font-family: 'Smiley Sans';
+  src: local('Smiley Sans'),
+       local('SmileySans-Oblique'),
+       url('/web/assets/fonts/SmileySans-Oblique.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+.videoSubtitles,
+.videoSubtitlesInner,
+.htmlvideoplayer::cue,
+video::cue {
+  font-family: 'Smiley Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
